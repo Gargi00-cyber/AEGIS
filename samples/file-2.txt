@@ -1,0 +1,1 @@
+%PDF- This is plain training text with a PDF prefix.

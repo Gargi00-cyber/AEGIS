@@ -1,0 +1,1 @@
+example.net. 600 IN TXT "v=spf1 -all"

@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.env*
+*.tsbuildinfo
+next-env.d.ts
+
+*.eml
+*.log
+private/
+.DS_Store
+AEGIS-Master-Prompt.md
+AEGIS-Offline.html
+Milestone-2.md
+!.env.example

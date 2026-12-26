@@ -1,0 +1,25 @@
+name: Report a problem
+description: Reproduce a problem with an AEGIS example
+body:
+  - type: markdown
+    attributes:
+      value: Do not include private messages, passwords, real incident details or private files.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Version
+      options:
+        - Next.js
+        - Static HTML or Pages
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce using a practice example
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed behaviour
+    validations:
+      required: true

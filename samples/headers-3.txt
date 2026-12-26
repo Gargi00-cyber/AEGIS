@@ -1,0 +1,3 @@
+From: team@example.org
+From: admin@example.net
+Subject: Duplicate sender
