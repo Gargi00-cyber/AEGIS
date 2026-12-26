@@ -158,4 +158,6 @@ The offline command builds Next.js and refreshes `docs/index.html`. Commit that 
 - [ ] Verify email delivery and cross-device history in a hosted project
 - [ ] Phase 2 — cases, team assignments and evidence-linked AI explanations
 
+https://gargi00-cyber.github.io/AEGIS/
+
 To contribute, reproduce a problem with a practice input, open an issue, and include a regression test in your pull request.
